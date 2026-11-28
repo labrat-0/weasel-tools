@@ -1,3 +1,13 @@
+<div align="center">
+
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/weasel-tools/main/.github/ratlabs-banner.svg" alt="RatLabs · WEASEL Tools" width="100%"></a>
+
+![shell](https://img.shields.io/badge/shell-bash-39d353?style=for-the-badge&labelColor=000000&color=0b130c&logo=gnubash&logoColor=39d353)
+![wsl2](https://img.shields.io/badge/wsl2-ubuntu-39d353?style=for-the-badge&labelColor=000000&color=0b130c&logo=ubuntu&logoColor=39d353)
+[![ratlabs](https://img.shields.io/badge/ratlabs-lab-39d353?style=for-the-badge&labelColor=000000&color=0b130c)](https://ratlabs.tech)
+
+</div>
+
 # 🧪 LabRat Mick's WEASEL Tools Setup
 
 *Supercharge your Windows 11 WSL2(Weasel😆) Ubuntu LTS environment* 🚀
@@ -78,6 +88,16 @@ MIT License © LabRat 🐀
 
 Made with ❤️ by Mick
 
-**LabRat Mick's WEASEL Tools — Your MS WSL2 Environment Starter Kit**
+**LabRat Mick's WEASEL Tools, Your MS WSL2 Environment Starter Kit**
+
+</div>
+
+---
+
+<div align="center">
+
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/weasel-tools/main/.github/ratlabs-footer.svg" alt="Do every act of your life as though it were the very last. Marcus Aurelius" width="100%"></a>
+
+<sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
 
 </div>
