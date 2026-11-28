@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/weasel-tools/main/.github/ratlabs-banner.svg" alt="RatLabs · WEASEL Tools" width="100%"></a>
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/weasel-tools/main/.github/ratlabs-banner.svg?v=202611281514" alt="RatLabs · WEASEL Tools" width="100%"></a>
 
-![shell](https://img.shields.io/badge/shell-bash-39d353?style=for-the-badge&labelColor=000000&color=0b130c&logo=gnubash&logoColor=39d353)
-![wsl2](https://img.shields.io/badge/wsl2-ubuntu-39d353?style=for-the-badge&labelColor=000000&color=0b130c&logo=ubuntu&logoColor=39d353)
-[![ratlabs](https://img.shields.io/badge/ratlabs-lab-39d353?style=for-the-badge&labelColor=000000&color=0b130c)](https://ratlabs.tech)
+![shell](https://img.shields.io/badge/shell-bash-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b&logo=gnubash&logoColor=7aa2f7)
+![wsl2](https://img.shields.io/badge/wsl2-ubuntu-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b&logo=ubuntu&logoColor=7aa2f7)
+[![ratlabs](https://img.shields.io/badge/ratlabs-lab-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)](https://ratlabs.tech)
 
 </div>
 
@@ -96,7 +96,7 @@ Made with ❤️ by Mick
 
 <div align="center">
 
-<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/weasel-tools/main/.github/ratlabs-footer.svg" alt="Do every act of your life as though it were the very last. Marcus Aurelius" width="100%"></a>
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/weasel-tools/main/.github/ratlabs-footer.svg?v=202611281514" alt="Do every act of your life as though it were the very last. Marcus Aurelius" width="100%"></a>
 
 <sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
 
